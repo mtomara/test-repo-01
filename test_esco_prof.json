@@ -3,7 +3,7 @@
     "source": "ESCO (European Skills, Competences, Qualifications and Occupations)",
     "generated_date": "2026-09-22",
     "description": "Modern occupations and their essential skills, knowledge, and abilities",
-    "total_occupations_in_sample": 15
+    "total_occupations_in_sample": 45
   },
   "occupations": [
     {
@@ -95,6 +95,198 @@
       "preferred_label": "Customer Success Manager",
       "alt_labels": ["Client Success Manager", "Account Manager"],
       "skills": ["Client onboarding", "Relationship building", "Issue resolution", "Drive product adoption", "Renewal strategies"]
+    },
+    {
+      "esco_code": "2512.4",
+      "preferred_label": "Frontend Developer",
+      "alt_labels": ["UI Developer", "Web Developer"],
+      "skills": ["HTML/CSS", "JavaScript frameworks", "Responsive design", "Cross-browser testing", "Web accessibility"]
+    },
+    {
+      "esco_code": "2512.5",
+      "preferred_label": "Mobile Developer",
+      "alt_labels": ["iOS Developer", "Android Developer"],
+      "skills": ["Mobile app development", "Swift/Kotlin", "Mobile UI design", "App store deployment", "Cross-platform frameworks"]
+    },
+    {
+      "esco_code": "2513.1",
+      "preferred_label": "QA Engineer",
+      "alt_labels": ["Test Automation Engineer", "Software Tester"],
+      "skills": ["Test case design", "Automated testing", "Regression testing", "Bug tracking", "Performance testing"]
+    },
+    {
+      "esco_code": "2521.1",
+      "preferred_label": "Database Administrator",
+      "alt_labels": ["DBA", "Database Engineer"],
+      "skills": ["Database design", "SQL optimization", "Backup and recovery", "Access control", "Database performance tuning"]
+    },
+    {
+      "esco_code": "2521.2",
+      "preferred_label": "Data Engineer",
+      "alt_labels": ["ETL Developer", "Big Data Engineer"],
+      "skills": ["Data pipeline design", "ETL processes", "Data warehousing", "SQL and NoSQL", "Distributed computing"]
+    },
+    {
+      "esco_code": "2529.2",
+      "preferred_label": "Security Engineer",
+      "alt_labels": ["Information Security Engineer", "Security Architect"],
+      "skills": ["Security architecture", "Encryption", "Identity and access management", "Security auditing", "Secure coding practices"]
+    },
+    {
+      "esco_code": "2529.3",
+      "preferred_label": "Penetration Tester",
+      "alt_labels": ["Ethical Hacker", "Security Tester"],
+      "skills": ["Vulnerability exploitation", "Penetration testing methodologies", "Reporting", "Social engineering", "Network scanning"]
+    },
+    {
+      "esco_code": "2514.1",
+      "preferred_label": "Machine Learning Engineer",
+      "alt_labels": ["ML Engineer", "AI Engineer"],
+      "skills": ["Model deployment", "MLOps", "Deep learning", "Feature engineering", "Model monitoring"]
+    },
+    {
+      "esco_code": "2514.2",
+      "preferred_label": "BI Analyst",
+      "alt_labels": ["Business Intelligence Analyst", "Reporting Analyst"],
+      "skills": ["Dashboard design", "SQL", "Data visualization tools", "KPI definition", "Data storytelling"]
+    },
+    {
+      "esco_code": "2431.16",
+      "preferred_label": "Performance Marketing Specialist",
+      "alt_labels": ["Paid Media Specialist", "PPC Specialist"],
+      "skills": ["Campaign management", "Google Ads", "Meta Ads", "Conversion rate optimization", "Budget allocation"]
+    },
+    {
+      "esco_code": "2431.17",
+      "preferred_label": "Brand Manager",
+      "alt_labels": ["Brand Strategist", "Brand Marketing Manager"],
+      "skills": ["Brand positioning", "Brand identity", "Market segmentation", "Campaign development", "Brand equity measurement"]
+    },
+    {
+      "esco_code": "2431.18",
+      "preferred_label": "PR Specialist",
+      "alt_labels": ["Public Relations Specialist", "Communications Specialist"],
+      "skills": ["Media relations", "Press release writing", "Crisis communication", "Event planning", "Stakeholder communication"]
+    },
+    {
+      "esco_code": "2431.19",
+      "preferred_label": "Email/CRM Marketer",
+      "alt_labels": ["CRM Marketing Specialist", "Lifecycle Marketer"],
+      "skills": ["Email campaign management", "Marketing automation", "Customer segmentation", "A/B testing", "Retention marketing"]
+    },
+    {
+      "esco_code": "2431.20",
+      "preferred_label": "Sales Manager",
+      "alt_labels": ["Account Executive", "Sales Team Lead"],
+      "skills": ["Sales pipeline management", "Negotiation", "Client relationship management", "Sales forecasting", "Territory management"]
+    },
+    {
+      "esco_code": "2431.21",
+      "preferred_label": "Account Executive",
+      "alt_labels": ["Sales Representative", "Business Development Manager"],
+      "skills": ["Lead generation", "Product demos", "Contract negotiation", "CRM usage", "Quota attainment"]
+    },
+    {
+      "esco_code": "2431.22",
+      "preferred_label": "SDR/BDR",
+      "alt_labels": ["Sales Development Representative", "Business Development Representative"],
+      "skills": ["Outbound prospecting", "Lead qualification", "Cold outreach", "CRM data management", "Appointment setting"]
+    },
+    {
+      "esco_code": "2413.2",
+      "preferred_label": "Accountant",
+      "alt_labels": ["Financial Accountant", "General Ledger Accountant"],
+      "skills": ["Bookkeeping", "Financial statements", "Tax compliance", "Accounts payable/receivable", "Audit support"]
+    },
+    {
+      "esco_code": "2413.3",
+      "preferred_label": "Financial Controller",
+      "alt_labels": ["Finance Controller", "Accounting Manager"],
+      "skills": ["Financial reporting", "Budget control", "Internal controls", "Month-end close", "Compliance"]
+    },
+    {
+      "esco_code": "2413.4",
+      "preferred_label": "Internal Auditor",
+      "alt_labels": ["Audit Specialist", "Compliance Auditor"],
+      "skills": ["Audit planning", "Risk assessment", "Control testing", "Audit reporting", "Regulatory compliance"]
+    },
+    {
+      "esco_code": "2413.5",
+      "preferred_label": "Tax Specialist",
+      "alt_labels": ["Tax Advisor", "Tax Analyst"],
+      "skills": ["Tax planning", "Tax return preparation", "Transfer pricing", "VAT compliance", "Tax research"]
+    },
+    {
+      "esco_code": "2423.2",
+      "preferred_label": "Recruiter",
+      "alt_labels": ["Talent Acquisition Specialist", "HR Recruiter"],
+      "skills": ["Sourcing", "Interviewing", "Candidate assessment", "Employer branding", "Applicant tracking systems"]
+    },
+    {
+      "esco_code": "2423.3",
+      "preferred_label": "L&D Specialist",
+      "alt_labels": ["Learning and Development Specialist", "Training Specialist"],
+      "skills": ["Training needs analysis", "Curriculum design", "E-learning development", "Training delivery", "Learning evaluation"]
+    },
+    {
+      "esco_code": "2423.4",
+      "preferred_label": "Compensation & Benefits Specialist",
+      "alt_labels": ["C&B Specialist", "Reward Specialist"],
+      "skills": ["Salary benchmarking", "Benefits administration", "Compensation structuring", "Pay equity analysis", "HRIS management"]
+    },
+    {
+      "esco_code": "2611.1",
+      "preferred_label": "Legal Counsel",
+      "alt_labels": ["In-house Lawyer", "Corporate Counsel"],
+      "skills": ["Contract drafting", "Legal research", "Regulatory compliance", "Dispute resolution", "Corporate governance"]
+    },
+    {
+      "esco_code": "2611.2",
+      "preferred_label": "Compliance Officer",
+      "alt_labels": ["Regulatory Compliance Officer", "Compliance Manager"],
+      "skills": ["Regulatory monitoring", "Compliance risk assessment", "Policy development", "Training delivery", "Audit coordination"]
+    },
+    {
+      "esco_code": "2141.1",
+      "preferred_label": "Civil Engineer",
+      "alt_labels": ["Structural Engineer", "Construction Engineer"],
+      "skills": ["Structural analysis", "CAD software", "Project estimation", "Construction management", "Building codes"]
+    },
+    {
+      "esco_code": "2142.1",
+      "preferred_label": "Mechanical Engineer",
+      "alt_labels": ["Design Engineer", "Manufacturing Engineer"],
+      "skills": ["CAD modelling", "Thermodynamics", "Material selection", "Manufacturing processes", "Quality control"]
+    },
+    {
+      "esco_code": "2143.1",
+      "preferred_label": "Electrical Engineer",
+      "alt_labels": ["Power Engineer", "Electronics Engineer"],
+      "skills": ["Circuit design", "Power systems", "PLC programming", "Electrical safety", "Control systems"]
+    },
+    {
+      "esco_code": "2151.1",
+      "preferred_label": "Quality Manager",
+      "alt_labels": ["QA Manager", "Quality Assurance Manager"],
+      "skills": ["Quality management systems", "ISO standards", "Audit management", "Process improvement", "Root cause analysis"]
+    },
+    {
+      "esco_code": "2151.2",
+      "preferred_label": "Manufacturing Engineer",
+      "alt_labels": ["Production Engineer", "Process Engineer"],
+      "skills": ["Production planning", "Lean manufacturing", "Process optimization", "Equipment maintenance", "Six Sigma"]
+    },
+    {
+      "esco_code": "2151.3",
+      "preferred_label": "Procurement Specialist",
+      "alt_labels": ["Purchasing Specialist", "Buyer"],
+      "skills": ["Supplier evaluation", "Contract negotiation", "Purchase order management", "Cost analysis", "Supply market research"]
+    },
+    {
+      "esco_code": "2151.4",
+      "preferred_label": "Warehouse Manager",
+      "alt_labels": ["Logistics Supervisor", "Distribution Manager"],
+      "skills": ["Inventory management", "Warehouse operations", "Staff scheduling", "Safety compliance", "Order fulfillment"]
     }
   ]
 }
